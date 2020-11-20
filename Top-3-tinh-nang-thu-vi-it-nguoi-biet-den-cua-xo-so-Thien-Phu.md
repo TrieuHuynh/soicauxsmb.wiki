@@ -46,7 +46,7 @@ Sau khi dò nếu trúng hệ thống sẽ báo bạn có trúng vé số ngày 
 
 Đối với những ai hay chọn giờ hoàng đạo để mua số hay chọn số, nếu gần đền giờ bạn chưa chọn được con nào may mắn cho mình, thì cũng đừng quá lo lắng quay thử xổ số sẽ giúp bạn có ngay những có lô hợp với bạn nhất. Chỉ cần một cài động tác nhỏ bạn có thể có ngay những con lô ưng ý qua từng bước sau.
 
-Bước 1: Bạn cần truy cập vào xổ số Thiên Phú sau đó chọn quay thử xổ số, đường dẫn mặc định sẽ là quay thử xổ số miền Bắc.
+Bước 1: Bạn cần truy cập vào xổ số Thiên Phú sau đó chọn quay thử xổ số, đường dẫn mặc định sẽ là [Quay thử XSMB](https://xosothienphu.com/quay-thu-xo-so-mien-bac.html).
 
 ![Quay thử xổ số](https://i.imgur.com/d7tRZsh.png)
 
