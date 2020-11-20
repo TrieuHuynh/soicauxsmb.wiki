@@ -48,7 +48,7 @@ Sau khi dò nếu trúng hệ thống sẽ báo bạn có trúng vé số ngày 
 
 Bước 1: Bạn cần truy cập vào xổ số Thiên Phú sau đó chọn quay thử xổ số, đường dẫn mặc định sẽ là quay thử xổ số miền Bắc.
 
-![Quay thử xổ số](https://imgur.com/gallery/52HiXuN)  
+![Quay thử xổ số](https://i.imgur.com/d7tRZsh.png)
 
 Bước 2: Nếu bạn không muốn quay miền Bắc, bạn có thể đổi thành miền Nam hay Trung tùy ý.bằng cách chọn vào 2 nút kế bên. Ngoài ra bạn có thể quay thử từng tỉnh (đài) cho từng ngày khác nhau. 
 
